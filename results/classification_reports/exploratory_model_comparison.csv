@@ -1,0 +1,3 @@
+Model,Accuracy (%),Precision (%),Recall (%),F1-Score (%),Evaluation split,Test samples,Checkpoint,Checkpoint SHA-256,Evaluation context,Evaluation run
+Custom CNN,97.25,97.28,97.25,97.24,test,1200,baseline_cnn.pth,2c43d99c83f1104d4c45b5a1bee1ffcf13387400eff8dbf39d2410f7675b2d7f,Exploratory; test split already inspected; not for model selection,Historical notebook comparison; timestamp unavailable
+ResNet18,100.0,100.0,100.0,100.0,test,1200,resnet18_hair.pth,77050531fda48c5e8523bc8a489d190907c6098b23a95749d24f011a093b9278,Exploratory; test split already inspected; not for model selection,Historical notebook comparison; timestamp unavailable

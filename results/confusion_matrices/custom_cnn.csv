@@ -1,0 +1,11 @@
+True / predicted,Alopecia Areata,Contact Dermatitis,Folliculitis,Head Lice,Lichen Planus,Male Pattern Baldness,Psoriasis,Seborrheic Dermatitis,Telogen Effluvium,Tinea Capitis
+Alopecia Areata,117,0,0,0,3,0,0,0,0,0
+Contact Dermatitis,0,119,0,0,1,0,0,0,0,0
+Folliculitis,0,0,117,0,1,0,0,0,0,2
+Head Lice,0,0,0,120,0,0,0,0,0,0
+Lichen Planus,0,0,0,1,115,0,0,1,0,3
+Male Pattern Baldness,0,0,0,0,1,119,0,0,0,0
+Psoriasis,0,0,0,0,0,0,119,0,1,0
+Seborrheic Dermatitis,1,0,1,0,0,0,3,114,1,0
+Telogen Effluvium,0,0,0,0,0,0,0,0,120,0
+Tinea Capitis,0,2,0,0,2,0,0,0,1,115

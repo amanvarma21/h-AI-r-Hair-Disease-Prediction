@@ -1,0 +1,107 @@
+{
+  "metrics": {
+    "model_name": "resnet18",
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "test_samples": 1200,
+    "class_names": [
+      "Alopecia Areata",
+      "Contact Dermatitis",
+      "Folliculitis",
+      "Head Lice",
+      "Lichen Planus",
+      "Male Pattern Baldness",
+      "Psoriasis",
+      "Seborrheic Dermatitis",
+      "Telogen Effluvium",
+      "Tinea Capitis"
+    ],
+    "checkpoint_path": "C:\\Desktop\\DeepLearning\\models\\resnet18_hair.pth",
+    "checkpoint_sha256": "2c01ee62e3580727b08697448d4e31d89956a5a973342e47b3f34c3f95819ac0",
+    "selected_epoch": 9,
+    "selected_val_loss": 9.51446226342038e-05,
+    "best_epoch": 9,
+    "best_val_loss": 9.51446226342038e-05,
+    "dataset_root": "C:\\Desktop\\DeepLearning\\dataset",
+    "evaluated_split": "test",
+    "evaluated_at_utc": "2026-11-29T03:32:25.306317+00:00",
+    "evaluation_note": "The supplied test split has already been inspected in historical comparisons; treat these results as exploratory."
+  },
+  "classification_report": {
+    "Alopecia Areata": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "Contact Dermatitis": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "Folliculitis": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "Head Lice": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "Lichen Planus": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "Male Pattern Baldness": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "Psoriasis": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "Seborrheic Dermatitis": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "Telogen Effluvium": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "Tinea Capitis": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1200.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1200.0
+    }
+  }
+}

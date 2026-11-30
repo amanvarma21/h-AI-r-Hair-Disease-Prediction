@@ -1,0 +1,15 @@
+data_root: "hAIr-dataset/Hair Diseases - Final"
+model_name: "resnet18"
+image_size: 224
+batch_size: 32
+learning_rate: 0.0005
+weight_decay: 0.0001
+epochs: 20
+patience: 4
+seed: 42
+device: "cuda"
+checkpoint_path: "models/resnet18_hair.pth"
+history_path: "results/training_history/resnet18.csv"
+training_metadata_path: "results/training_history/resnet18_metadata.json"
+evaluation_metrics_path: "results/classification_reports/resnet18.json"
+confusion_matrix_path: "results/confusion_matrices/resnet18.csv"

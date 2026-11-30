@@ -1,0 +1,26 @@
+{
+  "model_name": "custom_cnn",
+  "class_names": [
+    "Alopecia Areata",
+    "Contact Dermatitis",
+    "Folliculitis",
+    "Head Lice",
+    "Lichen Planus",
+    "Male Pattern Baldness",
+    "Psoriasis",
+    "Seborrheic Dermatitis",
+    "Telogen Effluvium",
+    "Tinea Capitis"
+  ],
+  "selected_epoch": 10,
+  "selected_val_loss": 0.06975097805882494,
+  "best_epoch": null,
+  "best_val_loss": null,
+  "checkpoint_path": "C:\\Desktop\\DeepLearning\\models\\baseline_cnn.pth",
+  "settings": {
+    "learning_rate": 0.001,
+    "epochs": 10,
+    "weight_decay": 0.0,
+    "early_stopping_patience": null
+  }
+}
